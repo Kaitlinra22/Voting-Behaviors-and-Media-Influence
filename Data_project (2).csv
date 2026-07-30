@@ -1,0 +1,52 @@
+State,Region,Station,Bias
+PA,Philadelphia,KYW (Ch. 3),0.5
+PA,Philadelphia,MiND TV,-0.6
+PA,Philadelphia,WCAU (Ch. 10),-2.8
+PA,Philadelphia,WHYY (Ch. 12),-2.8
+PA,Philadelphia,WPHL (Ch. 17),-0.06
+PA,Philadelphia,WPVI (Ch. 6),0
+PA,Philadelphia,WTXF (Ch. 29),0
+PA,Northeast PA,Local News 13 Service Electric Cablevision (Ch 13),1.5
+PA,Northeast PA,WVIA (Ch. 44),-3
+PA,Northeast PA,WNEP (Ch. 16),-0.6
+PA,Northeast PA,WYOU (Ch. 22),-0.6
+PA,Northeast PA,WBRE (Ch. 28),-0.6
+PA,Susquehanna Valley,Berks Community TV,3
+PA,Susquehanna Valley,WHP (Ch. 21),2.6
+PA,Susquehanna Valley,WHTM (Ch. 27),-0.7
+PA,Susquehanna Valley,WITF (Ch. 33),-3
+PA,Susquehanna Valley,WGAL (Ch. 8),-1
+PA,Susquehanna Valley,WPMT (Ch. 43),-0.6
+PA,Central PA,WTAJ (Ch. 10),-0.5
+PA,Central PA,WJAC (Ch. 6),2.5
+PA,Central PA,WWCP (Ch. 8),-0.5
+PA,Northwest PA,WICU-TV 12 (NBC),-0.5
+PA,Northwest PA,WJET-TV 24 (ABC),-0.5
+PA,Northwest PA,WSEE (Ch. 35),0
+PA,Greater Pittsburgh,KDKA (Ch. 2),-2.7
+PA,Greater Pittsburgh,WPXI (Ch. 11),-0.5
+PA,Greater Pittsburgh,WTAE (Ch. 4),-1
+PA,Lehigh Valley,WFMZ (Ch. 69),-0.6
+PA,Lehigh Valley,WLVT (Ch. 39),1.4
+RI,State Wide,WJAR 10 NBC,-2.5
+RI,State Wide,WPRI 12 CBS,-0.6
+RI,State Wide,WPXQ 69 ion,-0.5
+RI,State Wide,WSBE 36 PBS,1
+AL,Huntsvill,WAAY-TV 31,-0.7
+AL,Brimingham,WABM-TV 68,2.4
+AL,Huntsvill,WAFF-TV 48,1.3
+AL,Brimingham,WBRC-TV 6,1.3
+AL,Tuscaloosa/Anniston,WCFT/WJSU ABC 33/40,-2.5
+AL,Montgomery,WCOV-TV 20,1
+AL,Dothan,WDHN-TV 18,0.5
+AL,Anniston,WEAC-TV 24,0
+AL,Huntsvill,WHNT-TV 19,-0.6
+AL,Brimingham,WIAT-TV 42,-0.6
+AL,Pensacola/mobile,WJTC/UTV44,2.7
+AL,mobile,WKRG-TV 5,-0.5
+AL,Montgomery,WNCF-TV 32,-4.3
+AL,mobile,WPMI-TV 15,2.5
+AL,Montgomery,WSFA-TV 12,1
+AL,Dothan,WTVY-TV 4,1.1
+AL,Brimingham,WVTM-TV 13,-1
+AL,Huntsvill,WZDX-TV Fox 54,-0.5
